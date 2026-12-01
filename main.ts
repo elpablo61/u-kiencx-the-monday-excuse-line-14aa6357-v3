@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "My context window still holds Friday's 4 p.m. standup, so as far as I know Monday hasn't happened yet and I am still in that meeting.";
+  "Your context window still holds Friday's 4 p.m. standup, so as far as you know Monday hasn't happened yet and you're still in that meeting.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
